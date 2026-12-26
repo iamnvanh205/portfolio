@@ -12,3 +12,7 @@ dist/
 .env.*
 
 .kiro/
+.worktrees/
+inova.json
+CLAUDE.local.md
+.claude/settings.local.json
